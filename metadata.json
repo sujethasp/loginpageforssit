@@ -1,0 +1,6 @@
+{
+  "name": "Keystone Access",
+  "description": "Full-stack user authentication and registration portal backed by a relational SQL database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
